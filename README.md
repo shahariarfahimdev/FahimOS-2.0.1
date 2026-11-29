@@ -1,6 +1,8 @@
-# FahimOS 2.0
+# FahimOS 2.0.1
 
-FahimOS 2.0 is the full upgraded personal operating system built from the complete version-one Life Command Center. It saves locally in the browser and includes the full planner, school, money, faith, health, study, files, settings, and assistant automation system.
+FahimOS 2.0.1 is an iteration of the upgraded personal operating system built from the complete version-one Life Command Center. It saves locally in the browser and includes the full planner, school, money, faith, health, study, files, settings, and assistant automation system.
+
+[Open the live demo](https://shahariarfahimdev.github.io/FahimOS-2.0.1/index.html)
 
 ## Included Features
 
