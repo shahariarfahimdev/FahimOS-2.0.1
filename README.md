@@ -72,3 +72,9 @@ The assistant now prepares multi-step actions as a preview. FahimOS changes data
 - `api/assistant.js`
 - `assets/creative-command-bg.png`
 - `assets/fahim-os-logo.svg`
+
+## Portfolio navigation
+
+**Earlier release · Project 22 of 27.** Previous FahimOS release; [current portfolio version](https://github.com/shahariarfahimdev/FahimOS-2.0.2).
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
